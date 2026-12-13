@@ -1,2 +1,3 @@
 # ThucHanhGit
-cung la 36 thanh hoa
+Noi dung do thanh vien B viet.
+Noi dung do thanh vien C viet.
