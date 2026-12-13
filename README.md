@@ -1,2 +1,2 @@
 # ThucHanhGit
-thay doi noi dung
+xin chao thay và cac ban
